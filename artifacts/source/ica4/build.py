@@ -6,7 +6,7 @@ from reportlab.platypus import (BaseDocTemplate, PageTemplate, Frame, Paragraph,
                                 NextPageTemplate, PageBreak, Table, TableStyle, KeepTogether)
 from reportlab.lib.enums import TA_LEFT, TA_JUSTIFY
 
-LOGO = "/mnt/user-data/uploads/projects/personasync/branding/assets/logo/personasync-lockup-tm.png"
+LOGO = "../../../website/personasync-lockup-tm.png"
 OUT = "Bowman_ICA4_Sequence_and_State_Machine.pdf"
 
 Body = ParagraphStyle('Body', fontName='Helvetica', fontSize=10.5, leading=14, spaceAfter=6)
