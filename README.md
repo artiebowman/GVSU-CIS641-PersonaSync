@@ -1,4 +1,7 @@
-<img src="website/personasync-lockup-tm.png" alt="PersonaSync" width="320">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="website/personasync-lockup-tm-dark.svg">
+  <img src="website/personasync-lockup-tm.png" alt="PersonaSync" width="320">
+</picture>
 
 [![Project site](https://img.shields.io/badge/Project_site-artiebowman.github.io-4A3FD1?style=for-the-badge)](https://artiebowman.github.io/GVSU-CIS641-PersonaSync/)
 [![Online demo](https://img.shields.io/badge/Online_demo-app.personasync.dev-4A3FD1?style=for-the-badge)](https://app.personasync.dev)
